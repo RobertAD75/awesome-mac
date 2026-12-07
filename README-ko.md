@@ -912,6 +912,7 @@ Awesome Mac
 ### 비디오
 
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 긴 영상을 자막이 있는 세로형 짧은 클립으로 만들어 주는 워터마크 없는 무료 오프라인 앱. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
+* [FastAVConverter](https://robiapps.com/apps/fastavconverter/) - Mac 하드웨어 인코더로 동영상을 MP4로 줄이고 녹음과 동영상을 MP3로 변환하는 빠른 도구. ![][NAT]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 동영상을 원하는 용량으로 압축하고 HEIC 사진을 변환하며 PDF를 병합·분할·서명하는 오프라인 파일 도구. [![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [HandBrake](https://handbrake.fr/) - 거의 모든 형식에서 비디오를 변환하는 오픈 소스 비디오 트랜스코더. [![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [IINA](https://iina.io/) - macOS를 위한 현대적인 비디오 플레이어. [![][OSS]](https://github.com/iina/iina) ![][FREE]
