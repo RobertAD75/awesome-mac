@@ -1670,6 +1670,7 @@ Awesome Mac
 
 ## QuickLook 플러그인
 
+* [aep QuickView](https://robiapps.com/apps/aep-quickview/) - After Effects 프로젝트 파일(.aep, .aet, .aepx)의 Quick Look 미리보기와 Finder 썸네일을 제공. ![][NAT]
 * [CSV Quick Look](https://github.com/adamorad/csv-quick-look) - 가상 스크롤, 정렬, 필터, 다크 모드를 지원하는 CSV/TSV용 Quick Look 확장. [![][OSS]](https://github.com/adamorad/csv-quick-look) ![][FREE]
 * [QLMarkdown](https://github.com/sbarex/QLMarkdown) - 마크다운 파일을 위한 Quick Look 도구. [![][OSS]](https://github.com/sbarex/QLMarkdown) ![][FREE]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - Markdown, Mermaid, KaTeX 등을 미리 보는 Quick Look 확장. [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]

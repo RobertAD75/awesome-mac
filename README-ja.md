@@ -2202,6 +2202,7 @@ Awesome Mac
 
 > [![][AL]](https://github.com/sindresorhus/quick-look-plugins#readme)
 
+* [aep QuickView](https://robiapps.com/apps/aep-quickview/) - After Effects プロジェクトファイル（.aep、.aet、.aepx）のクイックルックプレビューと Finder サムネイルを表示。 ![][NAT]
 * [CSV Quick Look](https://github.com/adamorad/csv-quick-look) - 仮想スクロール、並べ替え、フィルター、ダークモードに対応した CSV/TSV 用 Quick Look 拡張。 [![][OSS]](https://github.com/adamorad/csv-quick-look) ![][FREE]
 * [QLMarkdown](https://github.com/sbarex/QLMarkdown) - Markdownファイル用のクイックルック拡張機能。 - ![][FREE] ![][OSS]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - Mermaid や KaTeX にも対応した Markdown 用 Quick Look 拡張。 [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]

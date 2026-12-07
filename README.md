@@ -2226,6 +2226,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 > [![][AL]](https://github.com/sindresorhus/quick-look-plugins#readme)
 
+* [aep QuickView](https://robiapps.com/apps/aep-quickview/) - Quick Look previews and Finder thumbnails for After Effects project files (.aep, .aet, .aepx). ![][NAT]
 * [CSV Quick Look](https://github.com/adamorad/csv-quick-look) - Quick Look extension for CSV and TSV files with virtual scrolling, sorting, filtering, and dark mode. [![][OSS]](https://github.com/adamorad/csv-quick-look) ![][FREE]
 * [QLMarkdown](https://github.com/sbarex/QLMarkdown) - Quick Look extension for Markdown files. - ![][FREE] ![][OSS]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - Quick Look extension for Markdown previews with Mermaid, KaTeX, GFM, TOC, and charts. [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]
